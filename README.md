@@ -1,6 +1,6 @@
 # GAM AdCP Demo System
 
-End-to-end demonstration of agentic AI ad buying using the AdCP (Ad Context Protocol) and Google Ad Manager.
+End-to-end demonstration of agentic AI ad buying using the AdCP (Ad Context Protocol) protocol, demo buyer and seller AI agents and Google Ad Manager.
 
 ## Overview
 
