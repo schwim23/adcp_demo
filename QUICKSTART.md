@@ -39,20 +39,30 @@ ad_manager:
 - OAuth credentials: Google Cloud Console → APIs & Services → Credentials
 - Refresh token: Run OAuth flow (see SETUP.md for details)
 
-### 3. Get Your Advertiser ID (2 minutes)
+### 3. Get Your GAM IDs (3 minutes)
 
-**Option A - From GAM UI:**
+You need two IDs from your GAM account:
+
+**Advertiser ID:**
 1. Log into Google Ad Manager
-2. Admin → Companies
-3. Find an advertiser
-4. Copy ID from URL
+2. Admin → Companies → Type: Advertiser
+3. Click on an advertiser
+4. Copy ID from URL (e.g., `companyId=5970944288`)
 
-**Option B - Create new test advertiser:**
+**Trafficker/User ID:**
+1. Admin → Users
+2. Click on your user
+3. Copy ID from URL (e.g., `userId=54879767`)
+
+Or use Claude Desktop after setup: `Use gam_get_users to list all users`
+
+### 4. Configure Buyer Agent (2 minutes)
+
+Copy the example config and edit it:
+
 ```bash
-# Will use gam_create_advertiser via Claude Desktop later
+cp buyer_agent_mcp/config.json.example buyer_agent_mcp/config.json
 ```
-
-### 4. Configure Buyer Agent (1 minute)
 
 Edit `buyer_agent_mcp/config.json`:
 
@@ -60,8 +70,14 @@ Edit `buyer_agent_mcp/config.json`:
 {
   "buyer_id": "buyer-techcorp",
   "buyer_name": "TechCorp Inc",
-  "gam_advertiser_id": "YOUR_ADVERTISER_ID_HERE",
-  "contact_email": "ads@techcorp.com",
+  "gam_advertiser_id": "5970944288",
+  "gam_trafficker_id": "54879767",
+  "trafficker_info": {
+    "email": "your.email@gmail.com",
+    "user_id": "54879767",
+    "name": "Your Name"
+  },
+  "contact_email": "ads@yourcompany.com",
   "default_settings": {
     "currency": "USD",
     "timezone": "America/New_York",
@@ -70,7 +86,7 @@ Edit `buyer_agent_mcp/config.json`:
 }
 ```
 
-Replace `YOUR_ADVERTISER_ID_HERE` with your real advertiser ID.
+Replace with your real IDs from step 3.
 
 ### 5. Configure Claude Desktop (3 minutes)
 

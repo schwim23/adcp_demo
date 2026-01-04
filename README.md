@@ -66,16 +66,26 @@ See [SETUP.md](SETUP.md) for detailed instructions on getting these credentials.
 
 ### 3. Configure Buyer Identity
 
-Edit `buyer_agent_mcp/config.json` with your real GAM advertiser ID:
+Edit `buyer_agent_mcp/config.json` with your real GAM IDs:
 
 ```json
 {
   "buyer_id": "buyer-techcorp",
   "buyer_name": "TechCorp Inc",
-  "gam_advertiser_id": "YOUR_REAL_ADVERTISER_ID",
+  "gam_advertiser_id": "YOUR_GAM_ADVERTISER_ID",
+  "gam_trafficker_id": "YOUR_GAM_TRAFFICKER_ID",
+  "trafficker_info": {
+    "email": "your.email@gmail.com",
+    "user_id": "YOUR_GAM_TRAFFICKER_ID",
+    "name": "Your Name"
+  },
   ...
 }
 ```
+
+**How to get these IDs:**
+- **Advertiser ID**: GAM → Admin → Companies → Select advertiser → ID in URL
+- **Trafficker ID**: GAM → Admin → Users → Select your user → ID in URL or use `gam_get_users` tool
 
 ### 4. Configure Claude Desktop
 
