@@ -1,0 +1,9 @@
+# MCP Server Framework
+mcp>=1.0.0
+
+# Google Ad Manager API Client
+googleads>=48.0.0
+
+# Additional dependencies
+python-dotenv>=1.0.0
+pydantic>=2.0.0

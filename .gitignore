@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+*.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials and sensitive files
+googleads.yaml
+google-ads.yaml
+service-account-*.json
+credentials.json
+*.pem
+*.key
+*.p12
+
+# Configuration files with real IDs (use .example templates instead)
+buyer_agent_mcp/config.json
+seller_agent_mcp/config.json
+
+# Cache directories
+.cache/
+seller_agent_mcp/.cache/
+*.cache
+
+# Logs
+*.log
+
+# Claude Desktop config (contains personal paths)
+claude_desktop_config.json

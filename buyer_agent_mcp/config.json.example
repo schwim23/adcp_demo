@@ -1,0 +1,22 @@
+{
+  "buyer_id": "buyer-techcorp",
+  "buyer_name": "TechCorp Inc",
+  "gam_advertiser_id": "YOUR_GAM_ADVERTISER_ID",
+  "gam_trafficker_id": "YOUR_GAM_TRAFFICKER_ID",
+  "contact_email": "ads@yourcompany.com",
+  "trafficker_info": {
+    "email": "your.email@gmail.com",
+    "user_id": "YOUR_GAM_TRAFFICKER_ID",
+    "name": "Your Name"
+  },
+  "default_settings": {
+    "currency": "USD",
+    "timezone": "America/New_York",
+    "preferred_pricing_model": "CPM"
+  },
+  "budget_limits": {
+    "min_campaign_budget": 100,
+    "max_campaign_budget": 100000,
+    "monthly_cap": 500000
+  }
+}

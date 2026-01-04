@@ -1,0 +1,141 @@
+{
+  "catalog_version": "1.0",
+  "network_code": "10236567",
+  "last_updated": "2026-01-03",
+  "products": [
+    {
+      "product_id": "adcp-video-001",
+      "product_name": "ADCP Video Premium",
+      "gam_ad_unit_id": "23332428432",
+      "gam_ad_unit_name": "adcp_video",
+      "format": "video",
+      "description": "Premium video placement with high engagement",
+      "sizes": [
+        {"width": 400, "height": 300},
+        {"width": 640, "height": 480}
+      ],
+      "pricing": {
+        "model": "CPM",
+        "rate_usd": 15.00,
+        "currency": "USD",
+        "minimum_spend": 500.00
+      },
+      "targeting": {
+        "geography": ["US", "CA", "UK"],
+        "device_types": ["desktop", "mobile", "tablet"],
+        "content_categories": ["news", "entertainment", "technology"]
+      },
+      "availability": {
+        "status": "available",
+        "monthly_impressions": 1000000,
+        "fill_rate": 0.85
+      },
+      "specs": {
+        "duration_seconds": [15, 30],
+        "video_formats": ["MP4", "WEBM"],
+        "aspect_ratio": "16:9"
+      }
+    },
+    {
+      "product_id": "adcp-display-homepage-001",
+      "product_name": "ADCP Display Homepage Premium",
+      "gam_ad_unit_id": "23333539619",
+      "gam_ad_unit_name": "adcp_display_homepage",
+      "format": "display",
+      "description": "High-visibility homepage display placement",
+      "sizes": [
+        {"width": 728, "height": 90, "name": "leaderboard"},
+        {"width": 300, "height": 250, "name": "medium_rectangle"},
+        {"width": 160, "height": 600, "name": "wide_skyscraper"},
+        {"width": 320, "height": 50, "name": "mobile_banner"}
+      ],
+      "pricing": {
+        "model": "CPM",
+        "rate_usd": 8.50,
+        "currency": "USD",
+        "minimum_spend": 250.00
+      },
+      "targeting": {
+        "geography": ["US", "CA", "UK", "AU"],
+        "device_types": ["desktop", "mobile", "tablet"],
+        "content_categories": ["news", "technology", "business", "lifestyle"]
+      },
+      "availability": {
+        "status": "available",
+        "monthly_impressions": 5000000,
+        "fill_rate": 0.90
+      },
+      "specs": {
+        "file_formats": ["JPG", "PNG", "GIF", "HTML5"],
+        "max_file_size_kb": 150,
+        "animation": true
+      }
+    },
+    {
+      "product_id": "adcp-display-homepage-002",
+      "product_name": "ADCP Display Homepage Standard",
+      "gam_ad_unit_id": "23333539619",
+      "gam_ad_unit_name": "adcp_display_homepage",
+      "format": "display",
+      "description": "Cost-effective homepage display placement",
+      "sizes": [
+        {"width": 468, "height": 60, "name": "banner"},
+        {"width": 300, "height": 250, "name": "medium_rectangle"},
+        {"width": 120, "height": 600, "name": "skyscraper"}
+      ],
+      "pricing": {
+        "model": "CPM",
+        "rate_usd": 5.00,
+        "currency": "USD",
+        "minimum_spend": 100.00
+      },
+      "targeting": {
+        "geography": ["US", "CA"],
+        "device_types": ["desktop", "mobile"],
+        "content_categories": ["news", "technology", "business"]
+      },
+      "availability": {
+        "status": "available",
+        "monthly_impressions": 3000000,
+        "fill_rate": 0.92
+      },
+      "specs": {
+        "file_formats": ["JPG", "PNG", "GIF"],
+        "max_file_size_kb": 100,
+        "animation": false
+      }
+    },
+    {
+      "product_id": "adcp-video-002",
+      "product_name": "ADCP Video Standard",
+      "gam_ad_unit_id": "23332428432",
+      "gam_ad_unit_name": "adcp_video",
+      "format": "video",
+      "description": "Standard video placement with good reach",
+      "sizes": [
+        {"width": 640, "height": 480}
+      ],
+      "pricing": {
+        "model": "CPM",
+        "rate_usd": 10.00,
+        "currency": "USD",
+        "minimum_spend": 250.00
+      },
+      "targeting": {
+        "geography": ["US"],
+        "device_types": ["desktop", "mobile"],
+        "content_categories": ["news", "entertainment"]
+      },
+      "availability": {
+        "status": "available",
+        "monthly_impressions": 750000,
+        "fill_rate": 0.80
+      },
+      "specs": {
+        "duration_seconds": [15, 30],
+        "video_formats": ["MP4"],
+        "aspect_ratio": "4:3"
+      }
+    }
+  ]
+}
